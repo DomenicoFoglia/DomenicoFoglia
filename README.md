@@ -1,16 +1,32 @@
-## Hi there 👋
+### Hi, I'm Domenico 👋
 
-<!--
-**DomenicoFoglia/DomenicoFoglia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer based in Catanzaro, Italy.
+I build web applications end to end with Laravel and React, and I care about clean architecture, real deployment, and shipping things people actually use.
 
-Here are some ideas to get you started:
+Currently focused on multi-tenant SaaS, AI integrations, and side projects that solve real problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### 🛠 Tech Stack
+
+**Frontend:** JavaScript, TypeScript, React, Vite, Bootstrap
+**Backend:** PHP, Laravel, REST API, MySQL
+**Tools:** Git, GitHub, VS Code, Nginx, VPS deployment
+**Also:** C#, C++, Dart, WordPress
+
+---
+
+#### 🚀 Featured Projects
+
+- **[Mirivo](https://mirivo.domenicofoglia.dev)** – Multi-tenant SaaS helpdesk / ticketing platform. Laravel 13 + React 19, workspace isolation, AI-generated FAQ and chatbot 'Mira' via Google Gemini.
+- **[CareerMode](https://carrermode.it)** – Job application tracker. Laravel + React, Google Gemini integration for CV/offer analysis and cover letter generation.
+- **[RicettAI](https://ricettai.netlify.app)** – React app that generates recipes from ingredients using Google Gemini, with a serverless backend on Netlify Functions.
+- **[Portfolio](https://domenicofoglia.dev)** – My personal site, projects, and contact.
+
+---
+
+#### 📫 Where to find me
+
+- Portfolio: [domenicofoglia.dev](https://domenicofoglia.dev)
+- LinkedIn: [linkedin.com/in/domenicofoglia](https://linkedin.com/in/domenicofoglia)
+- Email: foglia.dmnc@gmail.com
