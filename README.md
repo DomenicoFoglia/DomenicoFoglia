@@ -16,7 +16,7 @@ I'm looking for a role as a Full Stack, Backend, or Frontend Developer. On-site,
 
 - **Frontend:** JavaScript, TypeScript, React, Astro, Vite, Bootstrap
 - **Backend:** PHP, Laravel, REST API, MySQL
-- **Deploy and tools:** Git, GitHub Actions, Nginx, Linux VPS, VS Code
+- **Deploy and tools:** Git, GitHub Actions, Nginx, VS Code
 - **Also:** C#, C++, Dart, WordPress
 
 ---
@@ -24,7 +24,7 @@ I'm looking for a role as a Full Stack, Backend, or Frontend Developer. On-site,
 #### Featured projects
 
 - **[Mirivo](https://mirivo.domenicofoglia.dev)**: multi-tenant helpdesk with tickets, escalation, and internal chat. Laravel 13 and React 19, workspace isolation, FAQ generated from closed tickets and a chatbot ("Mira") powered by Google Gemini.
-- **[AZ-900 Studio](https://az900.domenicofoglia.dev)**: study site for the Azure Fundamentals exam, with 105 flashcards, 121 questions, and a timed exam simulation. Astro and React, deployed to my VPS through a GitHub Actions pipeline that checks the code and measures the live site with Lighthouse. [Source code](https://github.com/DomenicoFoglia/AZ900-studio)
+- **[AZ-900 Studio](https://az900.domenicofoglia.dev)**: study site for the Azure Fundamentals exam, with 105 flashcards, 121 questions, and a timed exam simulation. Astro and React, deployed to my VPS through a GitHub Actions pipeline that checks the code and measures the live site with Lighthouse.
 - **[CareerMode](https://carrermode.it)**: job application tracker. Laravel and React, with Google Gemini comparing your CV with the job offer and writing cover letters.
 - **[Sedh](https://sedh.netlify.app)**: showcase website for a client, a local artist. Vanilla HTML, CSS, and JavaScript, responsive.
 - **[RicettAI](https://ricettai.netlify.app)**: React app that generates recipes from your ingredients with Google Gemini, with a serverless backend on Netlify Functions.
