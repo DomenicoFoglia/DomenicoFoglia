@@ -5,7 +5,7 @@
 <br />
 
 <div align="center">
-  <strong>Full Stack Developer</strong> · Catanzaro, Italy
+  <strong>Full Stack Developer</strong>, Catanzaro, Italy
 </div>
 
 <br />
